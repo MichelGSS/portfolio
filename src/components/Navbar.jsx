@@ -126,7 +126,7 @@ export const Navbar = () => {
                 </span>
               </div>
               <span className="font-mono text-[10px] tracking-widest text-textTertiary uppercase">
-                DX // FULL STACK
+                TECH WRITING // DX
               </span>
             </div>
           </a>

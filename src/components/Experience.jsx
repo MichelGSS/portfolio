@@ -18,6 +18,13 @@ import { translations } from '../translations';
 const IMPACT_BRIDGES = {
   en: [
     {
+      engLabel: 'Docs-as-Code & Technical Validation',
+      engValue: 'Git, GitHub, Markdown/MDX, OpenAPI specs, automated quality checks & hands-on flow validation with engineering',
+      dxLabel: 'B2B Portals & Editorial Craft',
+      dxValue: 'English API docs, developer portals, integration guides, help centers, peer review & AI-assisted workflows',
+      synergy: 'Combining engineering-grade validation, peer review, and information architecture to keep B2B product and API documentation accurate as systems evolve.',
+    },
+    {
       engLabel: 'Docusaurus 3 & Style Linter Engineering',
       engValue: 'TypeScript, MDX 3, Mermaid diagrams, custom CLI style/link verifier & Lighthouse 100 optimization',
       dxLabel: 'Diátaxis & Enterprise Style Guide',
@@ -47,6 +54,13 @@ const IMPACT_BRIDGES = {
     },
   ],
   pt: [
+    {
+      engLabel: 'Docs-as-Code & Validação Técnica',
+      engValue: 'Git, GitHub, Markdown/MDX, specs OpenAPI, validações automatizadas de qualidade e testes práticos com a engenharia',
+      dxLabel: 'Portais B2B & Critério Editorial',
+      dxValue: 'Documentação de API em inglês, portais de devs, guias de integração, centrais de ajuda, revisão entre pares e fluxos com IA',
+      synergy: 'União de validação técnica na prática, revisão entre pares e arquitetura da informação para manter docs B2B e de API precisas conforme os produtos evoluem.',
+    },
     {
       engLabel: 'Engenharia Docusaurus 3 & Linter',
       engValue: 'TypeScript, MDX 3, diagramas Mermaid, verificador automático de estilo/links e nota 100 no Lighthouse',

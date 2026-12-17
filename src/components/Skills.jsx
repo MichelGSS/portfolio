@@ -18,7 +18,7 @@ import {
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../translations';
 
-const CATEGORY_ICONS = [Code2, BookOpen, Layers, Wrench, Globe];
+const CATEGORY_ICONS = [BookOpen, Layers, Code2, Wrench, Globe];
 
 const PIPELINE_META = [
   {

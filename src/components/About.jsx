@@ -174,13 +174,13 @@ const About = () => {
               <div className="flex flex-wrap items-center justify-between gap-3 pb-6 mb-7 border-b border-white/[0.08]">
                 <div className="inline-flex flex-wrap items-center gap-2 sm:gap-3 font-mono text-[11px] sm:text-xs tracking-wider">
                   <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.1] text-textPrimary font-semibold">
-                    <Code2 className="w-3.5 h-3.5 accent-text" />
-                    [ FULL STACK CODE ]
+                    <BookOpen className="w-3.5 h-3.5 accent-text" />
+                    [ TECHNICAL WRITING ]
                   </span>
                   <span className="accent-text font-bold text-sm select-none">⇄</span>
                   <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.1] text-textPrimary font-semibold">
-                    <BookOpen className="w-3.5 h-3.5 accent-text" />
-                    [ TECHNICAL WRITING ]
+                    <Code2 className="w-3.5 h-3.5 accent-text" />
+                    [ DOCS-AS-CODE ]
                   </span>
                 </div>
 
@@ -260,7 +260,7 @@ const About = () => {
               <div className="relative rounded-xl overflow-hidden border border-white/[0.1] bg-[#040406] h-64 sm:h-72 flex items-center justify-center">
                 <img
                   src={`${import.meta.env.BASE_URL}profile.jpg`}
-                  alt="Michel Silveira — Full Stack Developer & Technical Writer"
+                  alt="Michel Silveira — Technical Writer & Documentation Engineer"
                   loading="lazy"
                   className="w-full h-full object-contain object-top grayscale-[12%] contrast-[1.06] group-hover:scale-[1.03] group-hover:grayscale-0 transition-all duration-700 pb-6"
                 />

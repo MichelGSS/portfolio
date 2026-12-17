@@ -58,8 +58,8 @@ export const Hero = () => {
         type: 'output',
         text:
           lang === 'pt'
-            ? '→ Michel Silveira | Desenvolvedor Full Stack (JS/TS/Python/Rust) & Engenheiro de Documentação\n→ Total Control Technology & AWRIT | Base: Rio de Janeiro, BR (UTC-3) | Inglês C1 (EF SET)'
-            : '→ Michel Silveira | Full Stack Developer (JS/TS/Python/Rust) & Documentation Engineer\n→ Total Control Technology & AWRIT | Base: Rio de Janeiro, BR (UTC-3) | C1 English',
+            ? '→ Michel Silveira | Technical Writer @ WriteChoice & Engenheiro de Documentação @ Total Control\n→ Foco em Technical Writing, APIs (OpenAPI) & Docs-as-Code | Base: Rio de Janeiro, BR (UTC-3) | Inglês C1'
+            : '→ Michel Silveira | Technical Writer @ WriteChoice & Documentation Engineer @ Total Control\n→ Focused on Technical Writing, API Docs (OpenAPI) & Docs-as-Code | Base: Rio de Janeiro, BR (UTC-3) | C1 English',
       },
     ]);
   }, [lang]);
@@ -121,8 +121,8 @@ export const Hero = () => {
     } else if (cmd === 'whoami' || cmd === 'whoami --verbose') {
       response =
         lang === 'pt'
-          ? '→ Michel Silveira | Engenheiro de Documentação @ Total Control Technology & Technical Writer @ AWRIT\n→ Criador do SnapKit (Rust) | Em TI desde 2018 (Ex-Editora Globo 24/7)\n→ Graduado em Sistemas para Internet (IBMR/MEC) | Inglês C1 (EF SET)'
-          : '→ Michel Silveira | Documentation Engineer @ Total Control Technology & Technical Writer @ AWRIT\n→ Creator of SnapKit (Rust) | In IT since 2018 (Prev. Editora Globo 24/7)\n→ Degree in Internet Systems (IBMR/MEC) | English C1 Certified';
+          ? '→ Michel Silveira | Technical Writer @ WriteChoice & Engenheiro de Documentação @ Total Control\n→ Documentação de APIs B2B (OpenAPI), Docusaurus 3 & Criador do SnapKit (Rust)\n→ Em TI desde 2018 (Ex-AWRIT & Editora Globo 24/7) | Sistemas para Internet (IBMR/MEC) | Inglês C1'
+          : '→ Michel Silveira | Technical Writer @ WriteChoice & Documentation Engineer @ Total Control\n→ B2B API Docs (OpenAPI), Docusaurus 3 & Creator of SnapKit (Rust)\n→ In IT since 2018 (Prev. AWRIT & Editora Globo 24/7) | Degree in Internet Systems (IBMR/MEC) | C1 English';
     } else if (cmd === 'stack' || cmd === 'stack --json') {
       response = `{\n  "code": ["JavaScript", "TypeScript", "Python", "Rust", "React", "Next.js", "Node.js", "MongoDB", "SQL"],\n  "docsAsCode": ["Docusaurus 3 (MDX)", "Mermaid.js", "Redocly", "OpenAPI 3.1", "Automated Style Linters", "Git CI/CD"],\n  "frameworks": ["Diátaxis", "Microsoft Writing Style Guide", "Lighthouse 100 A11y/SEO"]\n}`;
     } else if (cmd === 'curl /api/weather' || cmd === 'weather') {
@@ -225,7 +225,7 @@ export const Hero = () => {
                 <span className="inline-block w-6 h-px bg-[var(--accent-hex)]" />
                 <span>{t.hero.greeting}</span>
                 <span className="font-serif italic text-base sm:text-lg text-[var(--accent-hex)] normal-case tracking-normal">
-                  Full Stack & DX
+                  Technical Writing & DX
                 </span>
               </motion.p>
 
@@ -458,7 +458,7 @@ export const Hero = () => {
                     {/* Portrait Image */}
                     <img
                       src={profileImgUrl}
-                      alt="Michel Silveira — Full Stack Developer & Technical Writer"
+                      alt="Michel Silveira — Technical Writer & Documentation Engineer"
                       className="relative z-10 w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.03]"
                     />
 
@@ -480,12 +480,12 @@ export const Hero = () => {
                     <div className="absolute inset-x-4 bottom-3.5 z-30 flex items-end justify-between gap-2">
                       <div>
                         <div className="font-mono text-[10px] text-[var(--accent-hex)] uppercase tracking-widest">
-                          SYS.ROLE // HYBRID ENGINEER
+                          SYS.ROLE // DOCS ENGINEER
                         </div>
                         <div className="font-display font-bold text-sm text-white">
                           {lang === 'pt'
-                            ? 'Autor de Código & Arquiteto de Specs'
-                            : 'Code Author & Spec Architect'}
+                            ? 'Technical Writer & Arquiteto de Docs'
+                            : 'Technical Writer & Docs Architect'}
                         </div>
                       </div>
 
